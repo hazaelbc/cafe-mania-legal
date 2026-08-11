@@ -1,0 +1,64 @@
+/* Paleta y tipografía tomadas de la app, para que quien llegue desde
+   Cafe Manía no sienta que salió a otro sitio. */
+:root {
+  --crema: #F5EFE6;
+  --tinta: #2E2A26;
+  --suave: #6B635A;
+  --verde: #7A8B6F;
+  --linea: #E2D9CB;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 0 20px 72px;
+  background: var(--crema);
+  color: var(--tinta);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 17px;
+  line-height: 1.65;
+  -webkit-text-size-adjust: 100%;
+}
+
+main { max-width: 720px; margin: 0 auto; }
+
+header { padding: 48px 0 8px; }
+
+h1 { font-size: 30px; line-height: 1.25; margin: 0 0 6px; }
+h2 { font-size: 21px; margin: 40px 0 10px; }
+h3 { font-size: 17px; margin: 26px 0 6px; }
+
+.fecha { color: var(--suave); font-size: 15px; margin: 0 0 8px; }
+
+a { color: var(--verde); }
+
+ul { padding-left: 22px; }
+li { margin-bottom: 8px; }
+
+/* Las tablas de datos son lo que más se consulta de una política; en el
+   teléfono no caben en una fila, así que se desplazan solas en vez de
+   empujar la página entera de lado. */
+.tabla-envoltura { overflow-x: auto; margin: 16px 0; }
+table { border-collapse: collapse; width: 100%; min-width: 460px; font-size: 15px; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--linea); vertical-align: top; }
+th { font-weight: 600; }
+
+footer {
+  max-width: 720px;
+  margin: 56px auto 0;
+  padding-top: 20px;
+  border-top: 1px solid var(--linea);
+  color: var(--suave);
+  font-size: 15px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --crema: #17150F;
+    --tinta: #EDE6DA;
+    --suave: #9C9385;
+    --verde: #A3B694;
+    --linea: #322D25;
+  }
+}
